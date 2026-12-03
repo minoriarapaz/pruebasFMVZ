@@ -911,12 +911,13 @@ Finalmente, la autora plantea preguntas sobre el futuro de la investigación en 
     alert('DR © 2026 Cintli Martínez Ortiz de Montellano');
 		}
 								);
-		document.querySelectorAll('img').forEach(img => {
-    	img.addEventListener('contextmenu', e => {
+		document.querySelectorAll('img, video').forEach(elemento => {
+    	elemento.addEventListener('contextmenu', e => {
       	e.preventDefault();
       	alert('DR © 2026 Cintli Martínez Ortiz de Montellano'); // Mensaje opcional
     	});
   		});
+		
 	</script>
 </body>
 </html>
